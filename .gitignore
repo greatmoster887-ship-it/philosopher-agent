@@ -1,0 +1,24 @@
+# 书籍文件（PDF/EPUB）
+data/books/*
+!data/books/.gitkeep
+
+# ChromaDB 向量数据库
+data/chroma_db/
+
+# API Key
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
